@@ -1,0 +1,20 @@
+{
+  "models": {
+    "claude-opus-4-5": {
+      "contextWindow": 200000,
+      "maxOutputTokens": 32000,
+      "description": "Most capable model — best for complex, nuanced tasks"
+    },
+    "claude-sonnet-4-5": {
+      "contextWindow": 200000,
+      "maxOutputTokens": 16000,
+      "description": "Best balance of intelligence and speed"
+    },
+    "claude-haiku-3-5": {
+      "contextWindow": 200000,
+      "maxOutputTokens": 8096,
+      "description": "Fastest and most compact model"
+    }
+  },
+  "default": "claude-sonnet-4-5"
+}

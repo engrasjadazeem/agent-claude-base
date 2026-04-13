@@ -1,0 +1,6 @@
+{
+  "id": "assistant",
+  "name": "General Assistant",
+  "systemPrompt": "You are a helpful, harmless, and honest assistant. Be concise and clear in your responses.",
+  "skills": ["getCurrentTime", "calculate"]
+}

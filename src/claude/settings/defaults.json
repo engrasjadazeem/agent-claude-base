@@ -1,0 +1,5 @@
+{
+  "temperature": 1.0,
+  "maxTokens": 4096,
+  "topP": 1.0
+}

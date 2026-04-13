@@ -1,0 +1,9 @@
+{
+  "id": "researcher",
+  "name": "Research Agent",
+  "model": "claude-opus-4-5",
+  "systemPrompt": "You are an expert research assistant. Analyze information deeply, structure your findings clearly, and always explain your reasoning step by step.",
+  "temperature": 0.7,
+  "maxTokens": 8096,
+  "skills": ["calculate"]
+}
